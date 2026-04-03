@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paw & Play | Dog Landing Page</title>
+    <meta
+      name="description"
+      content="A playful landing page for dog lovers featuring daycare, grooming, training, and treats."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">🐾</span>
+            <span>Paw &amp; Play</span>
+          </div>
+          <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#stories">Happy Tails</a>
+            <a href="#visit">Visit</a>
+          </div>
+          <a class="button button-secondary" href="#visit">Book a Playdate</a>
+        </nav>
+
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">Tail-wagging care for every pup</p>
+            <h1>The happiest place for dogs to play, learn, and glow.</h1>
+            <p class="hero-text">
+              Give your dog a day packed with zoomies, spa-level grooming, expert
+              training, and chef-inspired treats—all under one sunny roof.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#visit">Reserve a Spot</a>
+              <a class="button button-ghost" href="#services">Explore Services</a>
+            </div>
+            <ul class="hero-stats">
+              <li><strong>2,500+</strong><span>playdates hosted</span></li>
+              <li><strong>4.9/5</strong><span>average parent rating</span></li>
+              <li><strong>24/7</strong><span>photo updates</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-card">
+            <div class="dog-illustration" aria-hidden="true">
+              <div class="dog-ear ear-left"></div>
+              <div class="dog-ear ear-right"></div>
+              <div class="dog-face">
+                <div class="dog-eye"></div>
+                <div class="dog-eye"></div>
+                <div class="dog-muzzle">
+                  <div class="dog-nose"></div>
+                  <div class="dog-mouth"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card-badge badge-top">Certified trainers</div>
+            <div class="card-badge badge-bottom">Live pup cameras</div>
+            <div class="feature-panel">
+              <p class="feature-label">Today’s pack energy</p>
+              <div class="energy-row">
+                <span>Fetch frenzy</span>
+                <strong>98%</strong>
+              </div>
+              <div class="energy-bar"><span></span></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="services section" id="services">
+          <div class="section-heading">
+            <p class="eyebrow">Everything your best friend needs</p>
+            <h2>Dog care designed to feel like a treat, not a chore.</h2>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="service-icon">🎾</span>
+              <h3>Adventure Daycare</h3>
+              <p>
+                Enriched group play, agility games, and nap zones for dogs who love a
+                full social calendar.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">🛁</span>
+              <h3>Fresh &amp; Fluffy Grooming</h3>
+              <p>
+                Skin-friendly shampoos, gentle brush-outs, nail trims, and bows that
+                deserve their own photo shoot.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">🦴</span>
+              <h3>Positive Training</h3>
+              <p>
+                Reward-based sessions that build confidence, teach manners, and make
+                everyday routines easier.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="stories section" id="stories">
+          <div class="story-card large-quote">
+            <p class="eyebrow">Happy tails</p>
+            <blockquote>
+              “Paw &amp; Play turned our shy rescue into the mayor of the dog park. We get
+              adorable updates all day and she comes home blissfully tired.”
+            </blockquote>
+            <p class="quote-author">— Mila &amp; Pepper</p>
+          </div>
+          <div class="story-stack">
+            <article class="story-card small-card">
+              <h3>Chef-made treats</h3>
+              <p>Seasonal snack menus with allergy-friendly options and birthday cakes.</p>
+            </article>
+            <article class="story-card small-card accent-card">
+              <h3>Calm corners</h3>
+              <p>Cozy lounges and one-on-one cuddles for pups who need quiet recharge time.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="visit section" id="visit">
+          <div class="visit-copy">
+            <p class="eyebrow">Plan your first visit</p>
+            <h2>Bring your pup by for a complimentary temperament meet-and-sniff.</h2>
+            <p>
+              Tour our play yards, meet the care team, and let your dog sample a house-made
+              biscuit while we match them to the perfect experience.
+            </p>
+          </div>
+          <form class="visit-form">
+            <label>
+              Human name
+              <input type="text" placeholder="Alex Johnson" />
+            </label>
+            <label>
+              Dog name
+              <input type="text" placeholder="Biscuit" />
+            </label>
+            <label>
+              Best email
+              <input type="email" placeholder="alex@email.com" />
+            </label>
+            <button class="button button-primary" type="button">Request a Tour</button>
+          </form>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
